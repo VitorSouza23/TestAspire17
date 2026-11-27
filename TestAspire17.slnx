@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WebApi.Sample/WebApi.Sample.csproj" />
+  <Project Path="WebApi.ServiceDefaults/WebApi.ServiceDefaults.csproj" />
+</Solution>
